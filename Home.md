@@ -10,6 +10,6 @@ This documentation aims to provide the essential steps to start using this Tool 
 ---
 tl;dr: If you are in a hurry and want to obtain and test the GGUFs produced by this tool suite within minutes, follow these 3 steps.
 
-Step 1 - 🍳 Automatically make a GGUF recipe sized perfectly for your hardware with **[quant_assign.html](https://gguf.thireus.com/quant_assign.html)**
-Step 2 - ☁️ Download your GGUF using your recipe with **[quant_downloader.html](https://gguf.thireus.com/quant_downloader.html)**
-Step 3 - 🚀 Run anywhere - Use **llama.cpp**, **ik_llama.cpp**, or any GGUF-compatible framework.
+1. Step 1 - 🍳 Automatically make a GGUF recipe sized perfectly for your hardware with **[quant_assign.html](https://gguf.thireus.com/quant_assign.html)**
+1. Step 2 - ☁️ Download your GGUF using your recipe with **[quant_downloader.html](https://gguf.thireus.com/quant_downloader.html)**
+1. Step 3 - 🚀 Run anywhere - Use **llama.cpp**, **ik_llama.cpp**, or any GGUF-compatible framework.
