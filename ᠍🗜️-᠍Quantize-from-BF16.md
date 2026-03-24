@@ -1,1 +1,1 @@
-TODO
+https://github.com/Thireus/GGUF-Tool-Suite/blob/main/docs/Quantize%20from%20BF16.md
