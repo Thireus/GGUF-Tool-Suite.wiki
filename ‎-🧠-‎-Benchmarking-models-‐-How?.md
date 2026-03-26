@@ -1,1 +1,1 @@
-TODO
+https://github.com/Thireus/GGUF-Tool-Suite/blob/main/docs/Benchmarking%20models%20-%20How%3F.md
