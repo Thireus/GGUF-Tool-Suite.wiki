@@ -1,1 +1,1 @@
-https://github.com/Thireus/GGUF-Tool-Suite/blob/main/docs/Convert_model_to_BF16.md
+https://github.com/Thireus/GGUF-Tool-Suite/blob/main/docs/Convert%20model%20to%20BF16.md
